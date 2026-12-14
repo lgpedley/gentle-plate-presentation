@@ -13,9 +13,10 @@
 
     body {
       margin: 0;
+      min-height: 100vh;
       background: #f8e8ed;
       color: #702b49;
-      font-family: Georgia, serif;
+      font-family: Georgia, "Times New Roman", serif;
     }
 
     .page {
@@ -25,12 +26,20 @@
     }
 
     header {
-      margin-bottom: 45px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 3px solid #9b5270;
+      padding-bottom: 25px;
+      margin-bottom: 40px;
     }
 
     h1 {
-      font-size: clamp(2.5rem, 5vw, 4rem);
-      margin: 0 0 10px;
+      display: block;
+      color: #702b49;
+      font-size: clamp(2.8rem, 6vw, 4rem);
+      margin: 0;
     }
 
     .course {
@@ -38,38 +47,38 @@
       letter-spacing: 1px;
     }
 
-    .takeaway-card {
+    h2 {
+      font-size: 1.5rem;
+      margin: 0 0 12px;
+      color: #702b49;
+    }
+
+    .takeaway {
       border: 2px solid #9b5270;
       border-radius: 18px;
-      padding: 25px;
+      padding: 22px 25px;
       margin-bottom: 22px;
-      background: rgba(255,255,255,0.25);
+      background: rgba(255, 255, 255, 0.25);
     }
 
-    .takeaway-card h2 {
-      font-size: 1.5rem;
-      margin-top: 0;
-      margin-bottom: 12px;
-    }
-
-    .takeaway-card p {
+    p {
       font-family: Arial, sans-serif;
       font-size: 1rem;
       line-height: 1.7;
+      color: #70445f;
       margin: 0;
     }
 
-    .back-link {
+    a {
       display: inline-block;
-      margin-top: 15px;
       color: #702b49;
-      font-size: 1.1rem;
-      text-decoration: none;
-      border-bottom: 1px solid #9b5270;
-      padding-bottom: 5px;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      text-decoration-thickness: 2px;
+      margin-top: 15px;
     }
 
-    .back-link:hover {
+    a:hover {
       color: #9b5270;
     }
 
@@ -99,28 +108,28 @@
 
     <main>
 
-      <section class="takeaway-card">
+      <section class="takeaway">
         <h2>What I learned</h2>
         <p>
           I learned that food tracking can be enjoyable if it's done right. Not focusing on a calorie deficit or meeting a protein goal, but focusing on balanced meals with foods I already love. I also learned that any problem I have, I can create something to help me manage it. As long as I get creative and be willing to learn, I can solve any problem I have.
         </p>
       </section>
 
-      <section class="takeaway-card">
+      <section class="takeaway">
         <h2>What surprised me</h2>
         <p>
           I was really surprised to see the interest others showed in my website. Originally, I built this just for myself, but I found people asking me for the link. I was also surprised by how much I ended up caring for this website. I easily could have stopped at a plethora of stages before the final product, but I really care about how it works and looks.
         </p>
       </section>
 
-      <section class="takeaway-card">
+      <section class="takeaway">
         <h2>What was hardest</h2>
         <p>
           The hardest part was sorting my ideas. Choosing which ideas made the website and which ones didn't. I went through multiple color schemes, layouts, tracking styles, and more. Ultimately deciding when to stop was the hardest because I felt I could go forever and make it better and better.
         </p>
       </section>
 
-      <a class="back-link" href="index.html">← Back to the presentation</a>
+      <a href="index.html">← Back to the presentation</a>
 
     </main>
 
