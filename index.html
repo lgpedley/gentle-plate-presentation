@@ -1,124 +1,196 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grace Pedley | BMIS 235 Final Project</title>
+  <title>Gentle Plate | Final Project</title>
+
   <style>
-    :root {
-      --pink: #fff0fb;
-      --berry: #a20d69;
-      --border: #91366f;
-      --ink: #8e2865;
+    * {
+      box-sizing: border-box;
     }
-    * { box-sizing: border-box; }
+
     body {
       margin: 0;
-      min-height: 100vh;
-      background: var(--pink);
-      color: var(--berry);
-      font-family: Georgia, "Times New Roman", serif;
+      background: #f8e8ed;
+      color: #702b49;
+      font-family: Georgia, serif;
     }
+
     .page {
-      width: min(100%, 1200px);
-      min-height: 100vh;
-      margin: 0 auto;
-      padding: 54px 5.6% 48px;
+      max-width: 1200px;
+      margin: auto;
+      padding: 45px 8% 60px;
     }
+
     header {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 20px;
-      padding-bottom: 28px;
-      border-bottom: 3px solid var(--berry);
+      gap: 15px;
+      margin-bottom: 45px;
     }
-    h1 {
+
+    header h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
       margin: 0;
-      font-size: clamp(2.2rem, 5vw, 3.3rem);
-      letter-spacing: -1.8px;
-      font-weight: 700;
     }
+
     .course {
-      font-size: clamp(1rem, 2vw, 1.35rem);
-      font-weight: 700;
-      white-space: nowrap;
+      font-size: 1rem;
+      letter-spacing: 1px;
     }
+
     main {
       display: grid;
-      grid-template-columns: minmax(0, 1.65fr) minmax(270px, 1fr);
-      gap: clamp(34px, 7vw, 90px);
-      padding-top: 26px;
-      align-items: start;
+      grid-template-columns: 1fr 0.9fr;
+      gap: 45px;
+      align-items: center;
     }
-    .criteria { padding-top: 0; }
-    .criterion {
-      min-height: 145px;
-      border-left: 12px solid var(--border);
-      padding: 4px 0 12px 13px;
-      margin: 25px 0 32px;
+
+    .criteria {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
     }
+
     .criterion h2 {
-      margin: 0 0 12px;
-      font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+      font-size: 1.5rem;
+      margin: 0 0 8px;
     }
-    .placeholder {
-      color: #8f6680;
+
+    .criterion p {
       font-family: Arial, sans-serif;
-      font-size: 0.98rem;
-      line-height: 1.55;
+      font-size: 1rem;
+      line-height: 1.7;
       margin: 0;
-      max-width: 540px;
     }
+
     .cards {
       display: flex;
       flex-direction: column;
-      gap: 44px;
       align-items: center;
-      padding-top: 0;
+      gap: 25px;
     }
+
     .card {
-      width: min(100%, 270px);
-      min-height: 252px;
-      border: 10px solid var(--border);
-      border-radius: 28px;
+      width: min(100%, 320px);
+      min-height: 220px;
+      border: 10px solid #9b5270;
+      border-radius: 22px;
+      padding: 25px;
       display: flex;
       flex-direction: column;
-      align-items: center;
       justify-content: center;
+      align-items: center;
       text-align: center;
       text-decoration: none;
-      color: var(--berry);
-      padding: 20px;
-      transition: transform .18s ease, background .18s ease;
-      box-shadow: 2px 2px 0 rgba(145,54,111,.08);
+      color: #702b49;
+      background: rgba(255,255,255,0.25);
+      transition: transform 0.2s ease;
     }
-    .card:first-child { transform: rotate(-.5deg); }
-    .card:last-child { transform: rotate(.4deg); }
-    .card:hover, .card:focus-visible {
-      background: #ffe4f6;
+
+    .card:hover {
       transform: translateY(-4px);
       outline: none;
     }
-    .card-title { font-size: clamp(1.8rem, 3vw, 2.25rem); font-weight: 700; }
-    .card-subtitle { font-size: 1.25rem; margin-top: 8px; }
-    .arrow { font-family: Arial, sans-serif; font-size: 2.5rem; line-height: 1; margin-top: 10px; }
-    @media (max-width: 720px) {
-      .page { padding: 30px 6% 40px; }
-      header { align-items: flex-start; flex-direction: column; gap: 8px; }
-      main { grid-template-columns: 1fr; gap: 8px; }
-      .criterion { min-height: auto; margin: 24px 0 36px; }
-      .cards { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 18px; }
-      .card { width: min(46%, 250px); min-height: 190px; border-width: 8px; }
+
+    .card-title {
+      font-size: clamp(1.8rem, 3vw, 2.25rem);
+      font-weight: 700;
     }
+
+    .card-subtitle {
+      font-size: 1.25rem;
+      margin-top: 8px;
+    }
+
+    .arrow {
+      font-family: Arial, sans-serif;
+      font-size: 2.5rem;
+      line-height: 1;
+      margin-top: 10px;
+    }
+
+    /* DID IT WORK SECTION */
+
+    .did-it-work {
+      margin-top: 65px;
+      color: #702b49;
+    }
+
+    .did-it-work h2 {
+      font-size: 2.2rem;
+      margin-bottom: 25px;
+    }
+
+    .work-card {
+      border: 2px solid #9b5270;
+      border-radius: 18px;
+      padding: 22px 25px;
+      margin-bottom: 18px;
+      background: rgba(255,255,255,0.25);
+    }
+
+    .work-card h3 {
+      font-size: 1.3rem;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .work-card p {
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 30px 6% 40px;
+      }
+
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+      }
+
+      .card {
+        width: min(46%, 250px);
+        min-height: 190px;
+        border-width: 8px;
+      }
+    }
+
     @media (max-width: 430px) {
-      .cards { flex-direction: column; }
-      .card { width: min(100%, 270px); }
+      .cards {
+        flex-direction: column;
+      }
+
+      .card {
+        width: min(100%, 270px);
+      }
     }
   </style>
 </head>
+
 <body>
   <div class="page">
+
     <header>
       <h1>Grace Pedley</h1>
       <div class="course">BMIS 235 · Final Project</div>
@@ -126,36 +198,86 @@
 
     <main>
       <section class="criteria" aria-label="Project overview">
+
         <div class="criterion">
           <h2>The problem</h2>
-          <!-- Replace the placeholder below with your own words. -->
-          <p class="placeholder">The problem I'm solving is maintaining healthy eating habits for everyday people. When I say everyday people, I mean the students who have limited money and food option, the parents with too busy of weeks to remeber the last time they ate, or the coperate workers who are too busy to be planning 3 meals a day everyday. Many people struggle to make healthy food choices because of busy schedules, limited time, and everyday responsibilities. This can make it difficult to build consistent eating habits and maintain a healthy lifestyle.</p>
+          <p>
+            The problem I'm solving is maintaining healthy eating habits for everyday people. When I say everyday people, I mean the students who have limited money and food options, the parents with too busy of weeks to remember the last time they ate, or the corporate workers who are too busy to be planning three meals a day every day. Many people struggle to make healthy food choices because of busy schedules, limited time, and everyday responsibilities. This can make it difficult to build consistent eating habits and maintain a healthy lifestyle.
+          </p>
         </div>
 
         <div class="criterion">
           <h2>How I found it</h2>
-          <!-- Replace the placeholder below with your own words. -->
-          <p class="placeholder">I discovered this problem because I struggled with it. I'm a picky eater, I struggle to get all my food groups, and I have a busy schedule where eating is not always prioritized. After talking to my friends about my struggles, I realized the problem is a lot bigger than me. </p>
+          <p>
+            I discovered this problem because I struggled with it. I'm a picky eater, I struggle to get all my food groups, and I have a busy schedule where eating is not always prioritized. After talking to my friends about my struggles, I realized the problem is a lot bigger than me.
+          </p>
         </div>
 
         <div class="criterion">
           <h2>What "fixed" looks like</h2>
-          <!-- Replace the placeholder below with your own words. -->
-<p class="placeholder">To me, fixed means helping people enjoy more consistent and balanced meals without giving up the foods they know and love. Food is supposed to be enjoyable, not just fuel. It is not about perfection, but improvement in balance and consistency.</p>        </div>
+          <p>
+            To me, fixed means helping people enjoy more consistent and balanced meals without giving up the foods they know and love. Food is supposed to be enjoyable, not just fuel. It is not about perfection, but improvement in balance and consistency.
+          </p>
+        </div>
+
       </section>
 
       <nav class="cards" aria-label="Presentation links">
-        <!-- IMPORTANT: Replace href="#" with the public URL for your Gentle Plate tool. -->
-<a class="card" href="https://final-html.lpedley.workers.dev" target="_blank" rel="noopener">          <span class="card-title">The Solution</span>
+
+        <a class="card" href="https://final-html.lpedley.workers.dev" target="_blank" rel="noopener">
+          <span class="card-title">The Solution</span>
           <span class="card-subtitle">Gentle Plate</span>
           <span class="arrow" aria-hidden="true">⟶</span>
         </a>
+
         <a class="card" href="takeaways.html">
           <span class="card-title">Takeaways</span>
           <span class="arrow" aria-hidden="true">⟶</span>
         </a>
+
       </nav>
     </main>
+
+    <!-- DID IT WORK SECTION -->
+
+    <section class="did-it-work">
+      <h2>Did It Work?</h2>
+
+      <div class="work-card">
+        <h3>How it was used, and by whom:</h3>
+        <p>
+          I shared my website with three different friends, two women and one man,
+          and asked them to update me on their experiences using it. Each person
+          was focused on different things, but all three used every aspect of my
+          website to help with their individual needs.
+        </p>
+      </div>
+
+      <div class="work-card">
+        <h3>Did it fix the problem? How do I know?</h3>
+        <p>
+          After using the website, all three individuals reported eating at more
+          consistent times, getting all their meals in, and using the website to
+          help them make meals and plans. This showed me that the website was
+          helping them develop more balanced and consistent eating habits.
+          Everyone is different in their journey, but it was clear that each
+          person was benefiting from using the website.
+        </p>
+      </div>
+
+      <div class="work-card">
+        <h3>What I changed after testing:</h3>
+        <p>
+          After their experiences, I asked what I could change to improve the
+          website. Based on their suggestions, I added dropdown bars for the
+          longer content sections to make the website easier to navigate.
+          I also removed some of the encouraging aspects because I found that
+          the website was already enjoyable to use as it was. I didn't need
+          to add AI encouragement to make the experience helpful.
+        </p>
+      </div>
+    </section>
+
   </div>
 </body>
 </html>
