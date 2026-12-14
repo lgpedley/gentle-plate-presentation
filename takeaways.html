@@ -1,46 +1,133 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Takeaways | Grace Pedley</title>
+
   <style>
-    :root { --pink:#fff0fb; --berry:#a20d69; --border:#91366f; }
-    * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; background:var(--pink); color:var(--berry); font-family:Georgia,"Times New Roman",serif; }
-    .page { width:min(100%,1000px); margin:0 auto; padding:54px 6% 48px; }
-    header { display:flex; justify-content:space-between; align-items:baseline; gap:18px; border-bottom:3px solid var(--berry); padding-bottom:25px; }
-    h1 { margin:0; font-size:clamp(2.2rem,5vw,3.2rem); }
-    .course { font-size:1.2rem; font-weight:bold; }
-    h2 { font-size:1.7rem; margin:0 0 12px; }
-    .takeaway { border-left:12px solid var(--border); padding:4px 0 12px 16px; margin:36px 0; }
-    p { font:1rem/1.65 Arial,sans-serif; color:#70445f; max-width:760px; }
-    .placeholder { color:#8f6680; }
-    a { color:var(--berry); font: bold 1rem Arial,sans-serif; text-decoration-thickness:2px; }
-    @media(max-width:600px){ .page{padding:30px 6%;} header{flex-direction:column;align-items:flex-start;} }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f8e8ed;
+      color: #702b49;
+      font-family: Georgia, serif;
+    }
+
+    .page {
+      max-width: 950px;
+      margin: auto;
+      padding: 45px 8% 30px;
+    }
+
+    header {
+      margin-bottom: 45px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin: 0 0 10px;
+    }
+
+    .course {
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    .takeaway-card {
+      border: 2px solid #9b5270;
+      border-radius: 18px;
+      padding: 25px;
+      margin-bottom: 22px;
+      background: rgba(255,255,255,0.25);
+    }
+
+    .takeaway-card h2 {
+      font-size: 1.5rem;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .takeaway-card p {
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: #702b49;
+      font-size: 1.1rem;
+      text-decoration: none;
+      border-bottom: 1px solid #9b5270;
+      padding-bottom: 5px;
+    }
+
+    .back-link:hover {
+      color: #9b5270;
+    }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid #c58ba2;
+      padding: 25px 10px 10px;
+      margin-top: 55px;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 30px 6% 25px;
+      }
+    }
   </style>
 </head>
+
 <body>
   <div class="page">
+
     <header>
       <h1>Takeaways</h1>
       <div class="course">Grace Pedley · BMIS 235</div>
     </header>
 
-    <section class="takeaway">
-      <h2>What I learned</h2>
-      <p class="placeholder">I learned that food tracking can be enjoyable if it's done right. Not focusing on a calory deficit or or meeting a protein goal, but focusing on balanced meals with foods I already love. I also learned that any problem I have, I can create something to help me manage it. As long as I get creative and be willing to learn, I can solve any problem I have.</p>
-    </section>
-    <section class="takeaway">
-      <h2>What surprised me</h2>
-      <p class="placeholder">I was really surpised to see the interest others showed in my website. Originally, I built this just for myself, but I found people asking me for the link. I was also surpirde by how much I ended up caring for this website. I easily could have stopped at a plethora of stages before the final product, but I really care about how it works and looks.</p>
-    </section>
-    <section class="takeaway">
-      <h2>What was hardest</h2>
-      <p class="placeholder">The hardest part was sorting my ideas. Choosing which ideas made the website and which ones didn't. I went through multiple color schemes, layouts, tarcking styles, and more. Ultimately deciding when to stop was the hardest because I felt I could go forever and make it better and better. </p>
-    </section>
+    <main>
 
-    <p><a href="index.html">← Back to the presentation</a></p>
+      <section class="takeaway-card">
+        <h2>What I learned</h2>
+        <p>
+          I learned that food tracking can be enjoyable if it's done right. Not focusing on a calorie deficit or meeting a protein goal, but focusing on balanced meals with foods I already love. I also learned that any problem I have, I can create something to help me manage it. As long as I get creative and be willing to learn, I can solve any problem I have.
+        </p>
+      </section>
+
+      <section class="takeaway-card">
+        <h2>What surprised me</h2>
+        <p>
+          I was really surprised to see the interest others showed in my website. Originally, I built this just for myself, but I found people asking me for the link. I was also surprised by how much I ended up caring for this website. I easily could have stopped at a plethora of stages before the final product, but I really care about how it works and looks.
+        </p>
+      </section>
+
+      <section class="takeaway-card">
+        <h2>What was hardest</h2>
+        <p>
+          The hardest part was sorting my ideas. Choosing which ideas made the website and which ones didn't. I went through multiple color schemes, layouts, tracking styles, and more. Ultimately deciding when to stop was the hardest because I felt I could go forever and make it better and better.
+        </p>
+      </section>
+
+      <a class="back-link" href="index.html">← Back to the presentation</a>
+
+    </main>
+
+    <footer>
+      Grace Pedley · BMIS 235
+    </footer>
+
   </div>
 </body>
 </html>
